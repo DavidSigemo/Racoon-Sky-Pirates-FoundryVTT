@@ -291,7 +291,155 @@
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
 }
 
-/* Dialog styling */
+/* Ship Sheet Styling */
+.racoonskypirates.sheet.actor.ship {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: #2c3e50;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.racoonskypirates.sheet.actor.ship .ship-name {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ecf0f1;
+  margin: 0;
+}
+
+.ship-layout {
+  display: flex;
+  gap: 0;
+  padding: 0 !important;
+}
+
+.ship-customization {
+  padding: 20px;
+  flex: 1;
+  border-right: 2px solid #bdbdbd;
+}
+
+.ship-customization h2 {
+  color: #2c3e50;
+  font-size: 20px;
+  margin-bottom: 20px;
+  margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ship-option {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #ecf0f1;
+  border-radius: 5px;
+  border-left: 4px solid #3498db;
+}
+
+.ship-option label {
+  display: block;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.ship-option .ship-select {
+  width: 100%;
+  padding: 10px 8px;
+  height: auto;
+  min-height: 32px;
+  background: #ffffff;
+  color: #2c3e50;
+  border: 2px solid #34495e;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+.ship-option .ship-select option {
+  background: #ecf0f1;
+  color: #2c3e50;
+}
+
+.ship-option .ship-select:hover {
+  border-color: #3498db;
+}
+
+.ship-option .option-description {
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(52, 152, 219, 0.15);
+  border-left: 3px solid #3498db;
+  color: #2c3e50;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* Disaster Track */
+.disaster-track-section {
+  padding: 20px;
+  flex: 1;
+  background: #ecf0f1;
+}
+
+.disaster-track-section h2 {
+  color: #2c3e50;
+  font-size: 20px;
+  margin-bottom: 20px;
+  margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.disaster-track {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.disaster-level {
+  display: flex;
+  gap: 15px;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 4px;
+  border-left: 4px solid #e74c3c;
+}
+
+.disaster-level input[type="checkbox"] {
+  margin-top: 4px;
+  cursor: pointer;
+  min-width: 20px;
+  width: 20px;
+  height: 20px;
+  accent-color: #e74c3c;
+}
+
+.disaster-info {
+  flex: 1;
+}
+
+.disaster-info strong {
+  display: block;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.disaster-info p {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.disaster-level input[type="checkbox"]:checked ~ .disaster-info strong {
+  color: #e74c3c;
+  text-decoration: line-through;
+}
+
 .racoonskypirates.dialog {
   background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
 }

@@ -1,0 +1,78 @@
+<form class="{{cssClass}}" autocomplete="off">
+  <header class="sheet-header">
+    <div class="header-fields">
+      <h1 class="ship-name">{{actor.name}}</h1>
+      <div class="subtitle">Your garbage bucket of dreams</div>
+    </div>
+  </header>
+
+  <section class="sheet-body ship-layout">
+    <div class="ship-customization">
+      <h2>Customization</h2>
+
+      <div class="ship-option">
+        <label for="float-method">How does the ship float?</label>
+        <select id="float-method" class="ship-select" data-field="floatMethod">
+          <option value="">-- Select a method --</option>
+          {{#each floatMethods}}
+            <option value="{{this.id}}" {{#if (eq this.id ../shipData.floatMethod)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+        {{#if selectedFloatMethod}}<p class="option-description">{{selectedFloatMethod.description}}</p>{{/if}}
+      </div>
+
+      <div class="ship-option">
+        <label for="wrecked-car">Which Wrecked Car is in your ship?</label>
+        <select id="wrecked-car" class="ship-select" data-field="wreckedCar">
+          <option value="">-- Select a car --</option>
+          {{#each wreckedCars}}
+            <option value="{{this.id}}" {{#if (eq this.id ../shipData.wreckedCar)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+        {{#if selectedCar}}<p class="option-description">{{selectedCar.description}}</p>{{/if}}
+      </div>
+
+      <div class="ship-option">
+        <label for="home-appliance">Which Home Appliance is in your ship?</label>
+        <select id="home-appliance" class="ship-select" data-field="homeAppliance">
+          <option value="">-- Select an appliance --</option>
+          {{#each homeAppliances}}
+            <option value="{{this.id}}" {{#if (eq this.id ../shipData.homeAppliance)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+        {{#if selectedAppliance}}<p class="option-description">{{selectedAppliance.description}}</p>{{/if}}
+      </div>
+
+      <div class="ship-option">
+        <label for="carnival-ride">Which Carnival Ride is in your ship?</label>
+        <select id="carnival-ride" class="ship-select" data-field="carnivalRide">
+          <option value="">-- Select a ride --</option>
+          {{#each carnivalRides}}
+            <option value="{{this.id}}" {{#if (eq this.id ../shipData.carnivalRide)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+        {{#if selectedRide}}<p class="option-description">{{selectedRide.description}}</p>{{/if}}
+      </div>
+    </div>
+
+    <div class="disaster-track-section">
+      <h2>Disaster Track</h2>
+      <div class="disaster-track">
+        {{#each disasterTrack}}
+          <div class="disaster-level">
+            <input
+              type="checkbox"
+              class="disaster-checkbox"
+              data-level="{{this.level}}"
+              {{#if (lte this.level ../shipData.disasterTrack)}}checked{{/if}}
+            />
+            <div class="disaster-info">
+              <strong>{{this.level}}. {{this.name}}</strong>
+              <p>{{this.description}}</p>
+            </div>
+          </div>
+        {{/each}}
+      </div>
+    </div>
+  </section>
+</form>

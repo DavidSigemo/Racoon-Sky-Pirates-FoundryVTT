@@ -17,6 +17,19 @@ export class HouseData extends foundry.abstract.DataModel {
   }
 }
 
+export class ShipData extends foundry.abstract.DataModel {
+  static defineSchema() {
+    const fields = foundry.data.fields;
+    return {
+      floatMethod: new fields.StringField({ required: false, initial: "" }),
+      wreckedCar: new fields.StringField({ required: false, initial: "" }),
+      homeAppliance: new fields.StringField({ required: false, initial: "" }),
+      carnivalRide: new fields.StringField({ required: false, initial: "" }),
+      disasterTrack: new fields.NumberField({ required: false, initial: 0, min: 0, max: 6 })
+    };
+  }
+}
+
 export class RacoonItemData extends foundry.abstract.DataModel {
   static defineSchema() {
     const fields = foundry.data.fields;

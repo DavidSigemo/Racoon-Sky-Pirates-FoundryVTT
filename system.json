@@ -16,7 +16,8 @@
   "documentTypes": {
     "Actor": {
       "racoon": {},
-      "house": {}
+      "house": {},
+      "ship": {}
     },
     "Item": {
       "item": {}

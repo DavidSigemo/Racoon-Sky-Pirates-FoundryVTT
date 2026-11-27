@@ -403,6 +403,138 @@ export const RACOONS = {
   }
 };
 
+export const SHIPS = {
+  "dumpster-fire": {
+    "name": "The Dumpster Fire",
+    "subtitle": "Your garbage bucket of dreams"
+  }
+};
+
+export const SHIP_FLOAT_METHODS = [
+  {
+    "id": "hydrogen-balloons",
+    "name": "Balloons full of hydrogen",
+    "description": "Squishable bags. Quick altitude jumps. Sometimes jets of flame"
+  },
+  {
+    "id": "helicopter-blades",
+    "name": "Dozens of helicopter blades",
+    "description": "Change direction quickly. Cut through things. Get tangled up in things"
+  },
+  {
+    "id": "bat-wings",
+    "name": "Huge, mechanical bat wings",
+    "description": "Stealth mode. Impressive-looking. Might fly in circles"
+  },
+  {
+    "id": "magnets",
+    "name": "@#%$! magnets",
+    "description": "How do they work? Yoinks things. Sudden flips in polarity"
+  },
+  {
+    "id": "tesla-coils",
+    "name": "Wild, zapping Tesla coils",
+    "description": "Random, intense lightning. Might blow all the circuits"
+  },
+  {
+    "id": "dark-energy",
+    "name": "Tiny box labeled \"dark energy\"",
+    "description": "5-minute time skips. Unreliably invisible. Literally a black box"
+  }
+];
+
+export const WRECKED_CARS = [
+  {
+    "id": "porsche-911f",
+    "name": "'65 Porsche 911F",
+    "description": "0–60 mph in 8.6-ish seconds. Feel every gust of wind. Dodge artfully"
+  },
+  {
+    "id": "cadillac-deville",
+    "name": "'57 Cadillac DeVille",
+    "description": "Cushioned from shocks. Built to last. Ride in style"
+  },
+  {
+    "id": "chevy-bluebird",
+    "name": "'88 Chevy Bluebird School Bus",
+    "description": "Emergency escape hatches. Bright flashing lights. Big steel crate"
+  }
+];
+
+export const HOME_APPLIANCES = [
+  {
+    "id": "food-processor",
+    "name": "Food Processor",
+    "description": "Cut through anything. Jam things into the hopper. So many buttons and settings"
+  },
+  {
+    "id": "washing-machine",
+    "name": "Washing Machine",
+    "description": "Metal box to hide in. Lather, rinse and spin. Raccoon spa"
+  },
+  {
+    "id": "vacuum-cleaner",
+    "name": "Vacuum Cleaner",
+    "description": "Shoomp – suck things up. Extendable hose and nozzle. Turbo air"
+  }
+];
+
+export const CARNIVAL_RIDES = [
+  {
+    "id": "octopus",
+    "name": "Octopus",
+    "description": "Reach out with long arms. Crow's nest. Hang outside the ship"
+  },
+  {
+    "id": "gravitron",
+    "name": "Gravitron",
+    "description": "Torpedo Bay. Decoy Release. Ejector Seat"
+  },
+  {
+    "id": "zipper",
+    "name": "Zipper",
+    "description": "Scoop things up. Conveyor belt. Motorized gangplank"
+  },
+  {
+    "id": "pirate-ship",
+    "name": "\"Pirate Ship\"",
+    "description": "Battering Ram. Swings low. Nautical vibes"
+  }
+];
+
+export const DISASTER_TRACK = [
+  {
+    "level": 1,
+    "name": "Straining",
+    "description": "The ship's rivets might pop at any moment."
+  },
+  {
+    "level": 2,
+    "name": "♣♠A–3 Helm",
+    "description": "The ship makes a mess or gets caught—in the trees, in telephone wires, or smashing into a building. Describe what happens."
+  },
+  {
+    "level": 3,
+    "name": "♣♠4–5 Noise",
+    "description": "The ship attracts the attention of the Neighborhood Watch. Describe what happens."
+  },
+  {
+    "level": 4,
+    "name": "♣♠6–8 Rivets",
+    "description": "A piece of the ship falls out. It looks like it was probably important. Describe what happens."
+  },
+  {
+    "level": 5,
+    "name": "♣♠9–J Gears",
+    "description": "Pieces of the ship are falling out, breaking down or lighting up. Describe what happens."
+  },
+  {
+    "level": 6,
+    "name": "♣♠Q–K Explosion!",
+    "description": "The ship explodes or is otherwise destroyed. Every raccoon for themselves—abandon ship!"
+  }
+];
+
 export const APPROACHES = [
   "Deft",
   "Cunning",
