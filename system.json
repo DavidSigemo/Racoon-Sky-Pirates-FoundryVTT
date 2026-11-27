@@ -1,11 +1,11 @@
 {
   "id": "racoonskypirates",
   "title": "Racoon Sky Pirates",
-  "description": "An unofficial FoundryVTT module for the TTRPG Racoon Sky Pirates",
+  "description": "A FoundryVTT system for Racoon Sky Pirates",
   "version": "0.0.1",
   "compatibility": {
-    "minimum": 12,
-    "verified": 12
+    "minimum": 14,
+    "verified": 14
   },
   "authors": [{
     "name": "Blargh",
@@ -13,20 +13,36 @@
   }],
   "esmodules": ["racoonskypirates.mjs"],
   "styles": ["styles/system-styles.css"],
-  "template": "template.json",
-  "packs": [{
-    "name": "racoons",
-    "label": "Racoons",
-    "type": "Actor"
+  "documentTypes": {
+    "Actor": {
+      "racoon": {},
+      "house": {}
+    },
+    "Item": {
+      "item": {}
+    }
   },
-  {
-    "name": "houses",
-    "label": "Houses",
-    "type": "Actor"
-  }],
-  "languages": [{
-    "lang": "en",
-    "name": "English",
-    "path": "lang/en.json"
-  }]
+  "packs": [
+    {
+      "name": "racoons",
+      "label": "Racoons",
+      "type": "Actor",
+      "system": "racoonskypirates",
+      "path": "packs/racoons.db"
+    },
+    {
+      "name": "houses",
+      "label": "Houses",
+      "type": "Actor",
+      "system": "racoonskypirates",
+      "path": "packs/houses.db"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
 }

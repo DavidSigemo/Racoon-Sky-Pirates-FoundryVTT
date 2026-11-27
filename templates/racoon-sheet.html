@@ -1,10 +1,15 @@
 <form class="{{cssClass}}" autocomplete="off">
   <header class="sheet-header">
     <div class="header-fields">
-      <h1 class="charname">
-        <input type="text" name="name" value="{{actor.name}}" placeholder="Racoon Name" />
-      </h1>
-      <div class="subtitle">{{racoon.subtitle}}</div>
+      <div class="racoon-selector-header">
+        <label for="racoon-select">Select Racoon:</label>
+        <select id="racoon-select" class="racoon-select">
+          <option value="">-- Choose a Racoon --</option>
+          {{#each racoons}}
+            <option value="{{@key}}" {{#if (eq @key ../selectedRacoon)}}selected{{/if}}>{{this.name}} - {{this.subtitle}}</option>
+          {{/each}}
+        </select>
+      </div>
     </div>
   </header>
 
@@ -43,3 +48,4 @@
     </div>
   </section>
 </form>
+
