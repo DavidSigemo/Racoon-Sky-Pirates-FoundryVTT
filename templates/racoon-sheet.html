@@ -1,0 +1,45 @@
+<form class="{{cssClass}}" autocomplete="off">
+  <header class="sheet-header">
+    <div class="header-fields">
+      <h1 class="charname">
+        <input type="text" name="name" value="{{actor.name}}" placeholder="Racoon Name" />
+      </h1>
+      <div class="subtitle">{{racoon.subtitle}}</div>
+    </div>
+  </header>
+
+  <section class="sheet-body">
+    <div class="approaches-section">
+      <h2>Approaches</h2>
+      <div class="approaches">
+        {{#each racoon.approaches}}
+          <button type="button" class="approach-button" data-approach="{{this}}" title="Click to roll with {{this}}">
+            {{this}}
+          </button>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="actions-section">
+      <h2>Actions</h2>
+      <table class="actions-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Action</th>
+            <th>Approaches</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each racoon.actions}}
+            <tr class="action-row" data-action="{{this.number}}">
+              <td class="action-number">{{this.number}}</td>
+              <td class="action-name">{{this.name}}</td>
+              <td class="action-approaches">{{#if this.approaches}}{{joinArray this.approaches ', '}}{{else}}—{{/if}}</td>
+            </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</form>

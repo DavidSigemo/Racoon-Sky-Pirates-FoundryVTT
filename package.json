@@ -1,0 +1,21 @@
+{
+  "name": "racoonskypirates",
+  "version": "0.0.1",
+  "description": "An unofficial FoundryVTT module for the TTRPG Racoon Sky Pirates",
+  "keywords": [
+    "racoon",
+    "sky",
+    "pirates",
+    "foundry",
+    "foundryvtt",
+    "system",
+    "ttrpg"
+  ],
+  "license": "ISC",
+  "author": "Blargh",
+  "type": "commonjs",
+  "main": "system.json",
+  "scripts": {
+    "test": "npm run test"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "racoonskypirates",
+  "title": "Racoon Sky Pirates",
+  "description": "An unofficial FoundryVTT module for the TTRPG Racoon Sky Pirates",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": 12,
+    "verified": 12
+  },
+  "authors": [{
+    "name": "Blargh",
+    "discord": ".blargh"
+  }],
+  "esmodules": ["racoonskypirates.mjs"],
+  "styles": ["styles/system-styles.css"],
+  "template": "template.json",
+  "packs": [{
+    "name": "racoons",
+    "label": "Racoons",
+    "type": "Actor"
+  },
+  {
+    "name": "houses",
+    "label": "Houses",
+    "type": "Actor"
+  }],
+  "languages": [{
+    "lang": "en",
+    "name": "English",
+    "path": "lang/en.json"
+  }]
+}
